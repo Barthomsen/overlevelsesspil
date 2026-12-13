@@ -1,0 +1,17 @@
+{
+  "name": "OverlevelseSpil",
+  "short_name": "Overlevelse",
+  "description": "Overlev så mange dage som muligt på en øde ø.",
+  "lang": "da",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#1d4e7a",
+  "theme_color": "#1d4e7a",
+  "icons": [
+    { "src": "ikoner/ikon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "ikoner/ikon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "ikoner/ikon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
